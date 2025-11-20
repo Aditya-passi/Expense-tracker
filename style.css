@@ -1,0 +1,67 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+}
+
+body{
+    width : 100%;
+    min-height : 100vh;
+    background-color: #FFE45C;
+    display: flex;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.container{
+    width : 60%;
+    min-width : 600px;
+    background-color: #fff;
+    padding: 4rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.10);
+    margin : 4rem;
+}
+
+h1, h2,h3{
+    padding: 1rem 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+button, input {
+    padding: 0.6rem;
+    background-color: #f3f3f3;
+    border: 1px solid #d9d9d9;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+
+td, th {
+    text-align: left;
+    padding: 0.2rem;
+    border-bottom: solid black 1px;
+}
+
+table button{
+    width : 100%
+}
+
+input:focus, button:focus{
+    outline: none;
+    border: 2px solid #FFD000;
+    background-color: #fffde6;
+    box-shadow: 0 0 6px rgba(255, 208, 0, 0.6);
+}
+
+td:hover {
+    background-color: #f8f8f8;
+    transition: background-color 0.2s ease;
+}
