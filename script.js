@@ -1,4 +1,4 @@
-// This JS is AI Generated
+
 const titleInput = document.getElementById("title");
 const amountInput = document.getElementById("amount");
 const dateInput = document.getElementById("date");
@@ -71,7 +71,7 @@ addBtn.addEventListener("click", () => {
     dateInput.value = "";
 });
 
-// Delete expense using event delegation
+// Delete expense 
 list.addEventListener("click", (e) => {
     if (e.target.classList.contains("delete-btn")) {
         const index = e.target.getAttribute("data-index");
